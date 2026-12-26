@@ -1,0 +1,30 @@
+# 密钥与本地环境
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 编辑器与系统
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# 本地资料（法规原文缓存、未脱敏的合同样本等）
+data/local/
+*.local.*
+
+# 日志
+*.log
+
+# 前端依赖与构建产物（之后加 frontend/ 时用得上）
+node_modules/
+dist/
